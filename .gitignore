@@ -45,3 +45,5 @@ application/modules/*
 # Remove PHPStorm Project folders
 bonfire/.ideas
 .idea/*
+config.bat
+node_modules
