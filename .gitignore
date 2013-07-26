@@ -55,3 +55,5 @@ bonfire/.ideas
 
 # Ignore the installed.txt file
 public/install/installed.txt
+config.bat
+node_modules
